@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/costbreakdown.tsx","./src/components/resourcecalculator.tsx","./src/lib/pricingengine.test.ts","./src/lib/pricingengine.ts"],"version":"5.9.3"}
